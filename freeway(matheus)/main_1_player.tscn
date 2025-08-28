@@ -1,0 +1,53 @@
+[gd_scene load_steps=10 format=3 uid="uid://gj7xtrlxbvum"]
+
+[ext_resource type="Script" uid="uid://cuybak27sh68v" path="res://main.gd" id="1_k8kt0"]
+[ext_resource type="Texture2D" uid="uid://d1rwm7bl0btx8" path="res://Material freeway (1)/Material freeway/wallpaperfreeway.png" id="2_at821"]
+[ext_resource type="PackedScene" uid="uid://bau4rq1so8gou" path="res://player.tscn" id="3_kn8yn"]
+[ext_resource type="PackedScene" uid="uid://xo06t0pr4rvv" path="res://Cena.tscn" id="5_swcbs"]
+[ext_resource type="AudioStream" uid="uid://uefmmj87thu5" path="res://Material freeway (1)/Material freeway/sons/tema.wav" id="6_e3tsm"]
+[ext_resource type="AudioStream" uid="uid://btv6f4dcbwqu0" path="res://Material freeway (1)/Material freeway/sons/pontuaçao.mp3" id="7_w6re7"]
+[ext_resource type="AudioStream" uid="uid://b487tovxwb3nf" path="res://Material freeway (1)/Material freeway/sons/vitoria.mp3" id="8_rnqtx"]
+[ext_resource type="PackedScene" uid="uid://cod8hgx7wrfk5" path="res://hud.tscn" id="9_2wbvh"]
+[ext_resource type="PackedScene" uid="uid://cfmleaqkugkmr" path="res://carros.tscn" id="10_5dma2"]
+
+[node name="Main 1Player" type="Node"]
+script = ExtResource("1_k8kt0")
+
+[node name="Pista" type="Sprite2D" parent="."]
+position = Vector2(-1, -1)
+texture = ExtResource("2_at821")
+centered = false
+
+[node name="Player" parent="." instance=ExtResource("3_kn8yn")]
+position = Vector2(770, 672)
+
+[node name="LinhadeChegada" parent="." instance=ExtResource("5_swcbs")]
+position = Vector2(-1, 49)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="TimerCarrosRapido" type="Timer" parent="."]
+wait_time = 0.3
+autostart = true
+
+[node name="TimerCarrosLentos" type="Timer" parent="."]
+wait_time = 0.5
+autostart = true
+
+[node name="tema" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_e3tsm")
+
+[node name="ponto" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("7_w6re7")
+
+[node name="ganhou" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("8_rnqtx")
+
+[node name="HUD" parent="." instance=ExtResource("9_2wbvh")]
+
+[node name="Carros" parent="." instance=ExtResource("10_5dma2")]
+
+[connection signal="pontua" from="Player" to="." method="_on_player_pontua"]
+[connection signal="timeout" from="TimerCarrosRapido" to="." method="_on_timer_carros_rapido_timeout"]
+[connection signal="timeout" from="TimerCarrosLentos" to="." method="_on_timer_carros_lentos_timeout"]
+[connection signal="reinicia" from="HUD" to="." method="_on_hud_reinicia"]

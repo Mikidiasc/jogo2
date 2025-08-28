@@ -1,0 +1,149 @@
+[gd_scene load_steps=17 format=3 uid="uid://cfmleaqkugkmr"]
+
+[ext_resource type="Texture2D" uid="uid://b2ibf2kpnmc8d" path="res://Material freeway (1)/Material freeway/carros/coches (1).png" id="1_hfhn7"]
+[ext_resource type="Script" uid="uid://dt7xy5xnnkcef" path="res://carros.gd" id="1_ow73l"]
+[ext_resource type="Texture2D" uid="uid://bqax2n4wo8rtr" path="res://Material freeway (1)/Material freeway/carros/coches (2).png" id="2_ow73l"]
+[ext_resource type="Texture2D" uid="uid://bofv7lf51fv6v" path="res://Material freeway (1)/Material freeway/carros/coches (3).png" id="3_hj0pe"]
+[ext_resource type="Texture2D" uid="uid://df6njmcwssbyg" path="res://Material freeway (1)/Material freeway/carros/coches (4).png" id="4_545rc"]
+[ext_resource type="Texture2D" uid="uid://dww7ud5uyje2" path="res://Material freeway (1)/Material freeway/carros/coches (5).png" id="5_xh5i4"]
+[ext_resource type="Texture2D" uid="uid://b0byy6lysawcn" path="res://Material freeway (1)/Material freeway/carros/coches (6).png" id="6_awi5y"]
+[ext_resource type="Texture2D" uid="uid://bl1nv21eglsds" path="res://Material freeway (1)/Material freeway/carros/coches (8).png" id="7_ss4pm"]
+[ext_resource type="Texture2D" uid="uid://clwgbj7x30ecj" path="res://Material freeway (1)/Material freeway/carros/coches (9).png" id="8_w17nw"]
+[ext_resource type="Texture2D" uid="uid://bf5c3j1jbeu8e" path="res://Material freeway (1)/Material freeway/carros/coches (10).png" id="9_svoiv"]
+[ext_resource type="Texture2D" uid="uid://1d64d2gu3xlb" path="res://Material freeway (1)/Material freeway/carros/coches (11).png" id="10_jc17g"]
+[ext_resource type="Texture2D" uid="uid://csxq228wky13v" path="res://Material freeway (1)/Material freeway/carros/coches (12).png" id="11_7exwv"]
+[ext_resource type="Texture2D" uid="uid://ccnva2xswxsfu" path="res://Material freeway (1)/Material freeway/carros/coches (13).png" id="12_q5lu7"]
+[ext_resource type="Texture2D" uid="uid://brguf1es7y0vm" path="res://Material freeway (1)/Material freeway/carros/coches (14).png" id="13_f7y0f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x1buv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hfhn7")
+}],
+"loop": true,
+"name": &"carro01",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ow73l")
+}],
+"loop": true,
+"name": &"carro02",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_hj0pe")
+}],
+"loop": true,
+"name": &"carro03",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_545rc")
+}],
+"loop": true,
+"name": &"carro04",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_xh5i4")
+}],
+"loop": true,
+"name": &"carro05",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_awi5y")
+}],
+"loop": true,
+"name": &"carro06",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_ss4pm")
+}],
+"loop": true,
+"name": &"carro07",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_w17nw")
+}],
+"loop": true,
+"name": &"carro08",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_svoiv")
+}],
+"loop": true,
+"name": &"carro09",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_jc17g")
+}],
+"loop": true,
+"name": &"carro10",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_7exwv")
+}],
+"loop": true,
+"name": &"carro11",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_q5lu7")
+}],
+"loop": true,
+"name": &"carro12",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_f7y0f")
+}],
+"loop": true,
+"name": &"carro13",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_jc17g")
+}],
+"loop": true,
+"name": &"carro14",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5lhx6"]
+size = Vector2(50, 34)
+
+[node name="Carros" type="RigidBody2D"]
+gravity_scale = 0.0
+script = ExtResource("1_ow73l")
+
+[node name="Animacao" type="AnimatedSprite2D" parent="."]
+rotation = 1.5708
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_x1buv")
+animation = &"carro14"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_5lhx6")
+
+[node name="Notificador" type="VisibleOnScreenNotifier2D" parent="."]

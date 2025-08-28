@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://1h4j6gn5olwj"]
+
+[ext_resource type="Script" uid="uid://dymnw0t4hs1bb" path="res://botaoinicial.gd" id="1_7e3jp"]
+[ext_resource type="Script" uid="uid://dmpl08xub00ps" path="res://button_2.gd" id="2_0kg1w"]
+
+[node name="Node" type="Node"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="1Player" type="Button" parent="."]
+offset_left = 369.0
+offset_top = 421.0
+offset_right = 435.0
+offset_bottom = 452.0
+text = "1Player"
+script = ExtResource("1_7e3jp")
+
+[node name="2Players" type="Button" parent="."]
+offset_left = 643.0
+offset_top = 417.0
+offset_right = 717.0
+offset_bottom = 448.0
+text = "2Players"
+script = ExtResource("2_0kg1w")
+
+[connection signal="pressed" from="1Player" to="1Player" method="_on_pressed"]
+[connection signal="pressed" from="2Players" to="1Player" method="_on_players_pressed"]
+[connection signal="pressed" from="2Players" to="2Players" method="_on_pressed"]

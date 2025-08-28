@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b487tovxwb3nf"
+path="res://.godot/imported/vitoria.mp3-1de0e166526a53b446533bcb9dddf74f.mp3str"
+
+[deps]
+
+source_file="res://Material freeway (1)/Material freeway/sons/vitoria.mp3"
+dest_files=["res://.godot/imported/vitoria.mp3-1de0e166526a53b446533bcb9dddf74f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

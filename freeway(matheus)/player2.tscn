@@ -1,0 +1,201 @@
+[gd_scene load_steps=14 format=3 uid="uid://cebji0m800smd"]
+
+[ext_resource type="Script" uid="uid://j2uarvpwmfii" path="res://player_2.gd" id="1_4w63e"]
+[ext_resource type="Texture2D" uid="uid://c0w24tgt1qorg" path="res://bill1.png" id="2_4w63e"]
+[ext_resource type="Texture2D" uid="uid://jxyywu723jin" path="res://bill2.png" id="3_w5hk3"]
+[ext_resource type="Texture2D" uid="uid://dqybe1o822e3l" path="res://bill3.png" id="4_p0yjm"]
+[ext_resource type="Texture2D" uid="uid://cqwawe2g7ofl6" path="res://bill4.png" id="5_2q2f1"]
+[ext_resource type="Texture2D" uid="uid://hj3j1tpjthtq" path="res://bill5.png" id="6_80ark"]
+[ext_resource type="Texture2D" uid="uid://dt07no6lhkxqd" path="res://bill6.png" id="7_f2mwh"]
+[ext_resource type="Texture2D" uid="uid://b8cmyllw6awnb" path="res://bill7.png" id="8_k1i82"]
+[ext_resource type="Texture2D" uid="uid://d1pdmot1mvc0s" path="res://bill9.png" id="9_rnc2c"]
+[ext_resource type="Texture2D" uid="uid://bto5kngkm8uuh" path="res://bill8.png" id="10_fv66c"]
+[ext_resource type="AudioStream" uid="uid://bxystw6orhdf" path="res://Material freeway (1)/Material freeway/sons/Colisao certa.mp3" id="17_0p572"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u1c27"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4w63e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w5hk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_p0yjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2q2f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_80ark")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f2mwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k1i82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rnc2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fv66c")
+}],
+"loop": true,
+"name": &"baixo",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4w63e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w5hk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_p0yjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2q2f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_80ark")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f2mwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k1i82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rnc2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fv66c")
+}],
+"loop": true,
+"name": &"cima",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4w63e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w5hk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rnc2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2q2f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_p0yjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_80ark")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k1i82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fv66c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f2mwh")
+}],
+"loop": true,
+"name": &"direita",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4w63e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w5hk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k1i82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f2mwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_p0yjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2q2f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rnc2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fv66c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_80ark")
+}],
+"loop": true,
+"name": &"esquerda",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4w63e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_80ark")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w5hk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2q2f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_p0yjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f2mwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k1i82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rnc2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fv66c")
+}],
+"loop": true,
+"name": &"parado",
+"speed": 3.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_op7ga"]
+radius = 22.0
+
+[node name="Player2" type="Area2D"]
+position = Vector2(89, 55)
+script = ExtResource("1_4w63e")
+
+[node name="animacao" type="AnimatedSprite2D" parent="."]
+position = Vector2(2, 5)
+scale = Vector2(1.95834, 1.67733)
+sprite_frames = SubResource("SpriteFrames_u1c27")
+animation = &"parado"
+autoplay = "parado"
+
+[node name="Colisão" type="CollisionShape2D" parent="."]
+position = Vector2(0, -7)
+shape = SubResource("CircleShape2D_op7ga")
+metadata/_edit_group_ = true
+
+[node name="Audio" type="AudioStreamPlayer2D" parent="."]
+position = Vector2(7, -1)
+stream = ExtResource("17_0p572")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

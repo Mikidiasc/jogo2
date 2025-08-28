@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://uefmmj87thu5"
+path="res://.godot/imported/tema.wav-a54b6bbbaddd2fced9198df2addb118c.sample"
+
+[deps]
+
+source_file="res://Material freeway (1)/Material freeway/sons/tema.wav"
+dest_files=["res://.godot/imported/tema.wav-a54b6bbbaddd2fced9198df2addb118c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

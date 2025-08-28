@@ -1,0 +1,67 @@
+[gd_scene load_steps=3 format=3 uid="uid://cod8hgx7wrfk5"]
+
+[ext_resource type="Script" uid="uid://c1texux3v875q" path="res://hud.gd" id="1_64ctp"]
+[ext_resource type="FontFile" uid="uid://db6imrld5wxd2" path="res://Material freeway (1)/Material freeway/PressStart2P-Regular.ttf" id="2_8sq4i"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_64ctp")
+
+[node name="Placar" type="Label" parent="."]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.042
+offset_left = 434.0
+offset_top = 2.0
+offset_right = 534.0
+offset_bottom = 31.76
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_8sq4i")
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Placar2" type="Label" parent="."]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.539
+anchor_bottom = 0.042
+offset_left = -385.0
+offset_right = -334.92
+offset_bottom = 29.76
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_8sq4i")
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mensagem" type="Label" parent="."]
+offset_left = 390.0
+offset_top = 170.0
+offset_right = 890.0
+offset_bottom = 270.0
+theme_override_fonts/font = ExtResource("2_8sq4i")
+theme_override_font_sizes/font_size = 32
+text = "Player Ganhou"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -60.0
+offset_right = 200.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_8sq4i")
+theme_override_font_sizes/font_size = 32
+text = "Reniciar"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
